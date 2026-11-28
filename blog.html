@@ -114,6 +114,13 @@
             },
             {
                 "@type": "BlogPosting",
+                "headline": "ATK Ghost Gaming Mouse Review: 48g Carbon Shell, Dual 8K Polling, and Why It Matters",
+                "url": "https://volticastore.com/blog/ATKghostblog.html",
+                "datePublished": "2026-11-28",
+                "image": "https://volticastore.com/assets/images/ATKghostblog.jpg"
+            },
+            {
+                "@type": "BlogPosting",
                 "headline": "Beyond the Screen: Why the XReal 1S AI AR Smart Glasses Change How We Travel, Work, and Play",
                 "url": "https://volticastore.com/blog/xrealblog.html",
                 "datePublished": "2026-09-12",
@@ -126,11 +133,473 @@
     <title>Voltica Blog — Deep Dives into Smart Tech | Voltica Store</title>
 
     <style>
-        /* Full inlined CSS is included in the file — download recommended for the complete version */
-        /* ... (CSS complet déjà présent dans le fichier téléchargeable) ... */
+        /* =====================================================
+           HEADER + MOBILE MENU (from original inline)
+           ===================================================== */
+        .store-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(5, 5, 5, 0.7);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s ease;
+        }
+        .store-header.scrolled {
+            padding: 16px 40px;
+            background: rgba(5, 5, 5, 0.9);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+        .logo-acrylic { display: flex; align-items: center; gap: 12px; justify-self: start; transition: transform 0.3s ease; }
+        .logo-acrylic:hover { transform: scale(1.02); }
+        .logo-img { width: 32px; height: 32px; object-fit: contain; }
+        .logo-text { font-family: "Manrope", sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.15em; color: #fff; }
+        .store-nav { display: flex; align-items: center; justify-content: center; gap: 40px; justify-self: center; }
+        .nav-link { display: inline-flex; align-items: center; gap: 10px; color: rgba(255, 255, 255, 0.65); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; padding: 8px 0; }
+        .nav-link::before { content: ""; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 0; height: 1px; background: #fff; transition: width 0.3s ease; }
+        .nav-link:hover, .nav-link.nav-active { color: #fff; }
+        .nav-link:hover::before, .nav-link.nav-active::before { width: 100%; }
+        .nav-pulsar { width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px rgba(255, 255, 255, 0.8); animation: pulsePoint 2.5s ease-in-out infinite; flex-shrink: 0; }
+        .nav-active .nav-pulsar { box-shadow: 0 0 15px rgba(255, 255, 255, 1), 0 0 30px rgba(255, 255, 255, 0.5); animation-duration: 1.5s; }
+        .header-actions { justify-self: end; display: flex; align-items: center; gap: 16px; }
+        .cart-button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 999px; color: rgba(255, 255, 255, 0.8); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; transition: all 0.3s ease; position: relative; }
+        .cart-button:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.25); color: #fff; transform: translateY(-2px); }
+        .cart-button svg { width: 16px; height: 16px; transition: transform 0.3s ease; }
+        .cart-button:hover svg { transform: scale(1.1); }
+        .cart-count { position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; background: #fff; color: #050505; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; opacity: 0; transform: scale(0); transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55); }
+        .cart-button.has-items .cart-count { opacity: 1; transform: scale(1); }
+        .mobile-menu-toggle { display: none; position: relative; justify-self: end; width: 44px; height: 44px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 12px; backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); z-index: 1001; padding: 0; margin: 0; cursor: pointer; }
+        .mobile-menu-toggle:hover { background: rgba(255, 255, 255, 0.10); border-color: rgba(255, 255, 255, 0.22); }
+        .pulsar-triangle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 20px; height: 20px; }
+        .pulsar-triangle span { position: absolute; width: 5px; height: 5px; background: #fff; border-radius: 50%; box-shadow: 0 0 8px rgba(255, 255, 255, 0.9); animation: pulsePoint 2s ease-in-out infinite; }
+        .pulsar-triangle span:nth-child(1) { top: 0; left: 50%; transform: translateX(-50%); }
+        .pulsar-triangle span:nth-child(2) { bottom: 2px; left: 2px; animation-delay: 0.3s; }
+        .pulsar-triangle span:nth-child(3) { bottom: 2px; right: 2px; animation-delay: 0.6s; }
+        .mobile-menu-toggle.is-open { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.25); }
+        .mobile-menu-toggle.is-open .pulsar-triangle span { animation-duration: 1.2s; box-shadow: 0 0 14px rgba(255, 255, 255, 1); }
+        @keyframes pulsePoint { 0%, 100% { transform: scale(0.75); opacity: 0.35; } 50% { transform: scale(1.45); opacity: 1; } }
+        .mobile-menu-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(5, 5, 5, 0.85); backdrop-filter: blur(40px) saturate(150%); -webkit-backdrop-filter: blur(40px) saturate(150%); z-index: 999; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 24px; opacity: 0; pointer-events: none; transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: calc(88px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom)); }
+        .mobile-menu-overlay.active { opacity: 1; pointer-events: auto; }
+        .mobile-menu-overlay > :first-child { margin-top: auto; }
+        .mobile-menu-overlay > :last-child { margin-bottom: auto; }
+        .mobile-nav-link { display: inline-flex; align-items: center; gap: 12px; color: rgba(255, 255, 255, 0.7); font-size: 14px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; transition: all 0.3s ease; padding: 10px 20px; border-radius: 10px; flex-shrink: 0; }
+        .mobile-nav-link:hover, .mobile-nav-link.nav-active { color: #fff; background: rgba(255, 255, 255, 0.05); }
+        .mobile-nav-link .mobile-pulsar-dot { width: 5px; height: 5px; border-radius: 50%; background: #fff; box-shadow: 0 0 8px rgba(255, 255, 255, 0.8); animation: pulsePoint 2s ease-in-out infinite; }
+        .mobile-nav-link.nav-active .mobile-pulsar-dot { box-shadow: 0 0 15px rgba(255, 255, 255, 1), 0 0 30px rgba(255, 255, 255, 0.5); animation-duration: 1.5s; }
+        .mobile-cart-link { margin-top: 16px; padding: 12px 28px; border: 1px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.03); border-radius: 999px; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s ease; flex-shrink: 0; }
+        .mobile-cart-link:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.3); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15); }
+        .mobile-cart-link svg { width: 16px; height: 16px; }
+        .mobile-community-divider { width: 80px; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent); margin-top: 16px; flex-shrink: 0; }
+        .mobile-community-label { margin-top: 8px; font-size: 9px; letter-spacing: 0.2em; color: rgba(255, 255, 255, 0.4); font-weight: 600; text-transform: uppercase; flex-shrink: 0; }
+        .mobile-community-row { display: flex; gap: 16px; margin-top: 12px; flex-shrink: 0; }
+        .mobile-community-link { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 58px; height: 58px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 16px; background: rgba(255, 255, 255, 0.05); color: #fff; transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); overflow: hidden; }
+        .mobile-community-link::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(circle at center, rgba(255, 255, 255, 0.08), transparent 70%); opacity: 0; transition: opacity 0.3s ease; }
+        .mobile-community-link:hover::before { opacity: 1; }
+        .mobile-community-link:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.35); transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4); }
+        .mobile-community-link.facebook:hover { border-color: rgba(24, 119, 242, 0.5); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 25px rgba(24, 119, 242, 0.3); background: rgba(24, 119, 242, 0.12); }
+        .mobile-community-link.discord:hover { border-color: rgba(88, 101, 242, 0.5); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 25px rgba(88, 101, 242, 0.35); background: rgba(88, 101, 242, 0.12); }
+        .mobile-community-link.tiktok:hover { border-color: rgba(255, 0, 80, 0.5); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 25px rgba(255, 0, 80, 0.35); background: rgba(255, 0, 80, 0.12); }
+        .mobile-community-link svg { width: 24px; height: 24px; position: relative; z-index: 2; transition: transform 0.3s ease; }
+        .mobile-community-link:hover svg { transform: scale(1.1); }
+        .footer-social { display: flex; gap: 10px; align-items: center; padding-left: 16px; border-left: 1px solid rgba(255, 255, 255, 0.1); }
+        .footer-social-link { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 10px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.7); transition: all 0.3s ease; }
+        .footer-social-link:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.25); color: #fff; transform: translateY(-2px); }
+        .footer-social-link.facebook:hover { border-color: rgba(24, 119, 242, 0.4); box-shadow: 0 0 20px rgba(24, 119, 242, 0.25); }
+        .footer-social-link.discord:hover { border-color: rgba(88, 101, 242, 0.4); box-shadow: 0 0 20px rgba(88, 101, 242, 0.3); }
+        .footer-social-link.tiktok:hover { border-color: rgba(255, 0, 80, 0.4); box-shadow: 0 0 20px rgba(255, 0, 80, 0.3); }
+        .footer-social-link svg { width: 14px; height: 14px; fill: currentColor; }
+        .blog-product-cta { display: flex; flex-direction: column; gap: 12px; margin: 32px 0; padding: 24px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; align-items: flex-start; }
+        .blog-product-cta-buttons { display: flex; gap: 12px; flex-wrap: wrap; width: 100%; }
+        .blog-product-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; background: #fff; color: #050505; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; transition: all 0.3s ease; border: 1px solid transparent; }
+        .blog-product-button:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15); }
+        .blog-product-button.secondary { background: rgba(255, 255, 255, 0.06); color: #fff; border: 1px solid rgba(255, 255, 255, 0.15); }
+        .blog-product-button.secondary:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.3); box-shadow: none; }
+        .blog-product-cta-note { font-size: 13px; color: rgba(255, 255, 255, 0.6); margin-top: 4px; }
+        .blog-elite-callout { margin: 32px 0; padding: 24px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; }
+        .callout-badge { display: inline-block; padding: 6px 12px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: #fff; margin-bottom: 12px; }
+        .blog-elite-callout h3 { font-family: "Manrope", sans-serif; font-size: 18px; font-weight: 700; color: #fff; margin: 0 0 8px; }
+        .blog-elite-callout p { font-size: 15px; line-height: 1.6; color: rgba(255, 255, 255, 0.7); margin: 0 0 16px; }
+        .blog-button-ghost { background: transparent !important; color: #fff !important; border: 1px solid rgba(255, 255, 255, 0.3) !important; padding: 10px 20px !important; font-size: 13px !important; }
+        .blog-button-ghost:hover { background: rgba(255, 255, 255, 0.1) !important; border-color: #fff !important; }
+        @media (max-width: 850px) {
+            .store-header { padding: 16px 24px; grid-template-columns: 1fr auto !important; }
+            .header-actions { display: none; }
+            .store-nav { display: none !important; }
+            .mobile-menu-toggle { display: flex !important; align-items: center; justify-content: center; }
+            .mobile-menu-overlay { padding-top: calc(80px + env(safe-area-inset-top)); gap: 20px; }
+        }
+        @media (max-width: 560px) {
+            .mobile-menu-overlay { gap: 14px; padding-top: calc(76px + env(safe-area-inset-top)); padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+            .mobile-nav-link { font-size: 13px; padding: 8px 18px; gap: 10px; }
+            .mobile-cart-link { margin-top: 6px; padding: 10px 24px; font-size: 11px; }
+            .mobile-community-divider { margin-top: 6px; }
+            .mobile-community-label { margin-top: 2px; }
+            .mobile-community-row { margin-top: 6px; gap: 14px; }
+            .mobile-community-link { width: 52px; height: 52px; }
+            .mobile-community-link svg { width: 22px; height: 22px; }
+            .footer-social { border-left: none; padding-left: 0; padding-top: 8px; }
+            .footer-acrylic { flex-direction: column; gap: 16px; }
+            .blog-product-cta-buttons { flex-direction: column; }
+            .blog-product-button { width: 100%; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
+        .skip-link { position: fixed; top: -100px; left: 16px; z-index: 2000; padding: 12px 20px; background: #fff; color: #050505; border-radius: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; transition: top 0.3s ease; }
+        .skip-link:focus { top: 16px; outline: 2px solid #fff; outline-offset: 2px; }
+
+        /* =====================================================
+           VOLTICA BLOG CSS — FULL INLINED
+           ===================================================== */
+        :root {
+            --blog-black: #050505;
+            --blog-white: #ffffff;
+            --blog-white-soft: rgba(255, 255, 255, 0.72);
+            --blog-white-muted: rgba(255, 255, 255, 0.50);
+            --blog-white-faint: rgba(255, 255, 255, 0.28);
+            --blog-white-ghost: rgba(255, 255, 255, 0.08);
+            --blog-glass: rgba(255, 255, 255, 0.055);
+            --blog-glass-strong: rgba(255, 255, 255, 0.09);
+            --blog-glass-border: rgba(255, 255, 255, 0.12);
+            --blog-radius-small: 12px;
+            --blog-radius: 20px;
+            --blog-radius-large: 28px;
+            --blog-radius-xl: 34px;
+            --blog-ease: cubic-bezier(0.4, 0, 0.2, 1);
+            --blog-ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+            --blog-ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --blog-duration: 0.4s;
+            --blog-duration-slow: 0.7s;
+            --blog-content-max: 1180px;
+            --blog-reader-max: 720px;
+            --blog-font-display: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+            --blog-font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            --z-bg: 0;
+            --z-content: 2;
+            --z-sticky: 50;
+            --z-header: 1000;
+            --z-skip: 2000;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        .blog-hero-inner, .featured-article-card, .blog-card, .blog-newsletter-card, .article-nav-link { will-change: transform; transform: translateZ(0); }
+        .blog-featured, .blog-grid-section, .article-reader-section { contain: layout style; content-visibility: auto; contain-intrinsic-size: auto 600px; }
+        .blog-card { contain: layout style paint; }
+        .article-reader-section { content-visibility: auto; contain-intrinsic-size: auto 1200px; }
+        .blog-newsletter { content-visibility: auto; contain-intrinsic-size: auto 400px; }
+        .blog-main { position: relative; z-index: var(--z-content); width: min(var(--blog-content-max), calc(100% - 48px)); margin: 0 auto; padding-top: calc(140px + var(--safe-top)); isolation: isolate; }
+        .blog-main ::-webkit-scrollbar { width: 8px; }
+        .blog-main ::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.02); }
+        .blog-main ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.15); border-radius: 99px; }
+        .blog-main ::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.3); }
+        .blog-hero { position: relative; padding: 60px 0 70px; text-align: center; }
+        .blog-hero-inner { max-width: 820px; margin: 0 auto; animation: blogHeroFadeUp 1s var(--blog-ease) both; }
+        .blog-hero-kicker { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 32px; padding: 7px 16px; border: 1px solid var(--blog-glass-border); border-radius: 999px; background: var(--blog-glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: var(--blog-white-soft); font-family: var(--blog-font-display); font-size: 10px; letter-spacing: 0.28em; font-weight: 600; }
+        .blog-hero h1 { margin: 0 0 28px; font-family: var(--blog-font-display); font-size: clamp(44px, 7vw, 88px); line-height: 0.92; letter-spacing: -0.065em; font-weight: 800; background: linear-gradient(180deg, #ffffff 0%, #b8b8b8 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .blog-hero-subtitle { max-width: 540px; margin: 0 auto; font-family: var(--blog-font-body); font-size: clamp(14px, 1.6vw, 17px); line-height: 1.75; color: var(--blog-white-muted); font-weight: 400; }
+        .blog-categories { position: sticky; top: calc(88px + var(--safe-top)); z-index: var(--z-sticky); display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 -24px; padding: 16px 24px 20px; background: rgba(5, 5, 5, 0.72); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border-bottom: 1px solid rgba(255, 255, 255, 0.04); }
+        .blog-category-chip { position: relative; display: inline-flex; align-items: center; overflow: hidden; padding: 10px 22px; border: 1px solid var(--blog-glass-border); border-radius: 999px; background: var(--blog-glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--blog-white-muted); font-family: var(--blog-font-display); font-size: 11px; letter-spacing: 0.12em; font-weight: 600; text-transform: uppercase; text-decoration: none; transition: all var(--blog-duration) var(--blog-ease); }
+        .blog-category-chip::before { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%); transform: translateX(-100%); transition: transform 0.6s var(--blog-ease); }
+        .blog-category-chip:hover { color: var(--blog-white); border-color: rgba(255, 255, 255, 0.28); background: var(--blog-glass-strong); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(255, 255, 255, 0.06); }
+        .blog-category-chip:hover::before { transform: translateX(100%); }
+        .blog-category-chip.active { background: var(--blog-white); color: var(--blog-black); border-color: var(--blog-white); font-weight: 700; box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15); }
+        .blog-featured { padding: 40px 0 80px; }
+        .featured-article-card { display: grid; grid-template-columns: 1.2fr 1fr; gap: 0; overflow: hidden; border: 1px solid var(--blog-glass-border); border-radius: var(--blog-radius-large); background: linear-gradient(135deg, var(--blog-glass-strong), var(--blog-glass)); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); box-shadow: 0 35px 100px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08); transition: transform var(--blog-duration) var(--blog-ease), box-shadow var(--blog-duration) var(--blog-ease); }
+        .featured-article-card:hover { transform: translateY(-6px); box-shadow: 0 50px 130px rgba(0, 0, 0, 0.75), 0 0 50px rgba(255, 255, 255, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+        .featured-article-media { position: relative; display: block; overflow: hidden; min-height: 420px; background: #0a0a0a; }
+        .featured-article-media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.85) contrast(1.05); transition: transform 1.2s var(--blog-ease), filter 0.6s ease; }
+        .featured-article-card:hover .featured-article-media img { transform: scale(1.05); filter: saturate(1) contrast(1.08); }
+        .featured-article-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, transparent 60%, rgba(5, 5, 5, 0.4) 100%); }
+        .featured-article-content { display: flex; flex-direction: column; justify-content: center; padding: 50px 48px; }
+        .article-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; font-family: var(--blog-font-display); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: var(--blog-white-muted); }
+        .article-category { padding: 4px 12px; border: 1px solid var(--blog-glass-border); border-radius: 999px; background: var(--blog-glass); color: var(--blog-white); font-weight: 700; letter-spacing: 0.22em; }
+        .article-dot { flex: 0 0 auto; width: 3px; height: 3px; border-radius: 50%; background: var(--blog-white-faint); }
+        .article-read-time { color: var(--blog-white-faint); }
+        .featured-article-title { margin: 0 0 20px; font-family: var(--blog-font-display); font-size: clamp(26px, 3.2vw, 38px); line-height: 1.1; letter-spacing: -0.04em; font-weight: 800; }
+        .featured-article-title a { color: var(--blog-white); text-decoration: none; background-image: linear-gradient(180deg, transparent 60%, rgba(255, 255, 255, 0.15) 60%); background-size: 0% 100%; background-repeat: no-repeat; transition: background-size 0.5s var(--blog-ease); }
+        .featured-article-title a:hover { background-size: 100% 100%; }
+        .featured-article-excerpt { margin: 0 0 28px; font-family: var(--blog-font-body); font-size: 14px; line-height: 1.8; color: var(--blog-white-muted); }
+        .featured-article-footer { margin-top: auto; }
+        .read-article-link { position: relative; display: inline-flex; align-items: center; gap: 10px; overflow: hidden; padding: 14px 28px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: var(--blog-radius-small); background: var(--blog-white); color: var(--blog-black); font-family: var(--blog-font-display); font-size: 11px; letter-spacing: 0.12em; font-weight: 700; text-transform: uppercase; text-decoration: none; transition: all 0.4s var(--blog-ease); }
+        .read-article-link svg { width: 16px; height: 16px; transition: transform 0.4s var(--blog-ease); }
+        .read-article-link::before { content: ""; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent); transition: left 0.6s ease; }
+        .read-article-link:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(255, 255, 255, 0.18); }
+        .read-article-link:hover svg { transform: translateX(4px); }
+        .read-article-link:hover::before { left: 100%; }
+        .blog-grid-section { padding: 40px 0 90px; }
+        .blog-section-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .blog-section-header h2 { margin: 0; font-family: var(--blog-font-display); font-size: clamp(28px, 4vw, 42px); letter-spacing: -0.05em; font-weight: 700; }
+        .blog-section-count { font-family: var(--blog-font-display); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--blog-white-faint); font-weight: 600; }
+        .blog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+        .blog-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--blog-glass-border); border-radius: var(--blog-radius); background: linear-gradient(160deg, var(--blog-glass-strong), var(--blog-glass)); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06); transition: transform var(--blog-duration) var(--blog-ease), box-shadow var(--blog-duration) var(--blog-ease), border-color var(--blog-duration) var(--blog-ease); }
+        .blog-card:hover { transform: translateY(-8px); border-color: rgba(255, 255, 255, 0.22); box-shadow: 0 40px 100px rgba(0, 0, 0, 0.6), 0 0 40px rgba(255, 255, 255, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.1); }
+        .blog-card-media { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; background: #0a0a0a; }
+        .blog-card-media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.8) contrast(1.05); transition: transform 1s var(--blog-ease), filter 0.6s ease; }
+        .blog-card:hover .blog-card-media img { transform: scale(1.06); filter: saturate(1) contrast(1.1); }
+        .blog-card-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent 60%, rgba(5, 5, 5, 0.3) 100%); }
+        .blog-card-content { display: flex; flex-direction: column; flex: 1; padding: 28px; }
+        .blog-card-title { margin: 0 0 14px; font-family: var(--blog-font-display); font-size: 20px; line-height: 1.3; letter-spacing: -0.03em; font-weight: 700; }
+        .blog-card-title a { color: var(--blog-white); text-decoration: none; background-image: linear-gradient(180deg, transparent 65%, rgba(255, 255, 255, 0.18) 65%); background-size: 0% 100%; background-repeat: no-repeat; transition: background-size 0.5s var(--blog-ease); }
+        .blog-card-title a:hover { background-size: 100% 100%; }
+        .blog-card-excerpt { flex: 1; margin: 0 0 20px; font-family: var(--blog-font-body); font-size: 13px; line-height: 1.75; color: var(--blog-white-muted); }
+        .blog-card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-family: var(--blog-font-display); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blog-white-faint); font-weight: 600; }
+        .blog-grid-empty { grid-column: 1 / -1; padding: 60px 32px; border: 1px dashed rgba(255, 255, 255, 0.14); border-radius: var(--blog-radius); background: rgba(255, 255, 255, 0.02); text-align: center; }
+        .blog-grid-empty .blog-empty-dot { display: inline-block; width: 6px; height: 6px; margin-bottom: 18px; border-radius: 50%; background: #ffffff; box-shadow: 0 0 18px #ffffff; animation: pulsePoint 2s infinite; }
+        .blog-grid-empty p { margin: 0; font-family: var(--blog-font-body); font-size: 13px; line-height: 1.8; color: var(--blog-white-muted); }
+        .blog-newsletter { padding: 60px 0 100px; }
+        .blog-newsletter-card { position: relative; overflow: hidden; width: min(720px, 100%); margin: 0 auto; padding: 60px 48px; border: 1px solid rgba(255, 255, 255, 0.13); border-radius: var(--blog-radius-large); background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)); backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px); box-shadow: 0 40px 100px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.1); text-align: center; }
+        .blog-newsletter-card::before { content: ""; position: absolute; top: -100px; left: 50%; width: 400px; height: 200px; background: radial-gradient(ellipse, rgba(255, 255, 255, 0.05), transparent 70%); filter: blur(40px); pointer-events: none; transform: translateX(-50%); }
+        .blog-newsletter-card .pulse-dot { display: inline-block; width: 7px; height: 7px; margin-bottom: 24px; border-radius: 50%; background: var(--blog-white); box-shadow: 0 0 25px var(--blog-white); animation: pulsePoint 2s infinite; }
+        .blog-newsletter-card h2 { margin: 0 0 16px; font-family: var(--blog-font-display); font-size: clamp(28px, 4vw, 42px); letter-spacing: -0.05em; line-height: 1.05; font-weight: 700; }
+        .blog-newsletter-card p { max-width: 420px; margin: 0 auto 32px; font-family: var(--blog-font-body); font-size: 14px; line-height: 1.7; color: var(--blog-white-muted); }
+        .blog-newsletter-button { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px; overflow: hidden; min-height: 52px; padding: 0 36px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: var(--blog-radius-small); background: var(--blog-white); color: var(--blog-black); font-family: var(--blog-font-display); font-size: 11px; letter-spacing: 0.12em; font-weight: 700; text-transform: uppercase; text-decoration: none; transition: all 0.4s var(--blog-ease); }
+        .blog-newsletter-button::before { content: ""; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent); transition: left 0.6s ease; }
+        .blog-newsletter-button:hover { transform: translateY(-3px); box-shadow: 0 20px 50px rgba(255, 255, 255, 0.15), 0 0 30px rgba(255, 255, 255, 0.1); }
+        .blog-newsletter-button:hover::before { left: 100%; }
+        @keyframes blogHeroFadeUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes blogFadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .blog-featured, .blog-grid-section, .article-reader-section, .blog-newsletter { animation: blogFadeInUp 0.8s var(--blog-ease) both; }
+        .blog-grid .blog-card:nth-child(1) { animation-delay: 0.1s; }
+        .blog-grid .blog-card:nth-child(2) { animation-delay: 0.2s; }
+        .blog-grid .blog-card:nth-child(3) { animation-delay: 0.3s; }
+        .blog-grid .blog-card:nth-child(4) { animation-delay: 0.4s; }
+        @keyframes pulsePoint { 0%, 100% { transform: scale(0.75); opacity: 0.35; } 50% { transform: scale(1.45); opacity: 1; } }
+        .blog-category-chip:focus-visible, .blog-card-title a:focus-visible, .featured-article-title a:focus-visible, .read-article-link:focus-visible, .blog-product-button:focus-visible, .blog-newsletter-button:focus-visible, .article-nav-link:focus-visible, blockquote cite a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 6px; }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } .featured-article-card:hover, .blog-card:hover, .article-figure:hover { transform: none !important; } }
+        @media (max-width: 960px) { .blog-main { padding-top: calc(120px + var(--safe-top)); } .blog-categories { top: calc(72px + var(--safe-top)); gap: 10px; } .featured-article-card { grid-template-columns: 1fr; } .featured-article-media { min-height: 320px; } .featured-article-media::after { background: linear-gradient(180deg, transparent 60%, rgba(5, 5, 5, 0.4) 100%); } .blog-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
+        @media (max-width: 640px) { .blog-main { width: calc(100% - 32px); padding-top: calc(110px + var(--safe-top)); } .blog-hero { padding: 40px 0 50px; } .blog-hero h1 { font-size: clamp(38px, 10vw, 56px); } .blog-categories { top: calc(64px + var(--safe-top)); gap: 8px; margin: 0 -16px; padding: 14px 16px 16px; } .blog-category-chip { padding: 8px 16px; font-size: 10px; } .blog-featured { padding: 20px 0 60px; } .featured-article-content { padding: 32px 24px; } .featured-article-media { min-height: 240px; } .blog-grid-section { padding: 30px 0 70px; } .blog-grid { grid-template-columns: 1fr; gap: 24px; } .blog-section-header { flex-direction: column; align-items: flex-start; gap: 8px; } .article-reader-section { padding: 20px 0 80px; } .blog-newsletter { padding: 40px 0 80px; } .blog-newsletter-card { padding: 48px 28px; border-radius: var(--blog-radius); } }
+        @media (max-width: 390px) { .blog-hero h1 { font-size: 36px; } .blog-category-chip { padding: 7px 14px; font-size: 9px; } .featured-article-content { padding: 24px 18px; } .blog-card-content { padding: 22px; } .blog-card-title { font-size: 18px; } .blog-newsletter-card { padding: 40px 22px; } .blog-newsletter-button { width: 100%; padding: 0 20px; } }
+        @media print { .blog-categories, .article-nav, .blog-newsletter, .blog-lifetime-callout, .blog-product-cta { display: none !important; } body, .blog-main { background: #fff !important; color: #000 !important; } .blog-hero h1, .article-reader-title, .featured-article-title, .blog-card-title, .article-reader-body h2 { color: #000 !important; -webkit-text-fill-color: #000 !important; } .article-reader-body, .article-reader-body p, .article-reader-body li, .featured-article-excerpt, .blog-card-excerpt { color: #333 !important; } * { box-shadow: none !important; text-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; } }
     </style>
 </head>
 <body>
-    <!-- Le reste du fichier (header, main avec liens corrigés, footer, scripts) est dans le fichier téléchargeable ci-dessus -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <div class="voltica-ambient" aria-hidden="true">
+        <span class="ambient-orb one"></span>
+        <span class="ambient-orb two"></span>
+        <span class="ambient-orb three"></span>
+        <div class="pulse-network">
+            <span class="pulse-point pp1"></span>
+            <span class="pulse-point pp2"></span>
+            <span class="pulse-point pp3"></span>
+            <span class="pulse-point pp4"></span>
+            <span class="pulse-point pp5"></span>
+        </div>
+    </div>
+
+    <header class="store-header" id="storeHeader">
+        <a href="index.html" class="logo-acrylic" aria-label="Voltica Store Home">
+            <img src="logo.png" alt="Voltica Store Logo" class="logo-img" width="32" height="32" loading="eager" fetchpriority="high">
+            <span class="logo-text">VOLTICA</span>
+        </a>
+        <nav class="store-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link"><span class="nav-pulsar" style="animation-delay: 0.2s;"></span>HOME</a>
+            <a href="store.html" class="nav-link"><span class="nav-pulsar" style="animation-delay: 0.4s;"></span>STORE</a>
+            <a href="blog.html" class="nav-link nav-active"><span class="nav-pulsar"></span>BLOG</a>
+            <a href="about.html" class="nav-link"><span class="nav-pulsar" style="animation-delay: 0.6s;"></span>ABOUT</a>
+            <a href="contact.html" class="nav-link"><span class="nav-pulsar" style="animation-delay: 0.8s;"></span>CONTACT</a>
+        </nav>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileMenuOverlay">
+            <div class="pulsar-triangle"><span></span><span></span><span></span></div>
+        </button>
+    </header>
+
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true">
+        <a href="index.html" class="mobile-nav-link"><span class="mobile-pulsar-dot" style="animation-delay: 0.1s;"></span>HOME</a>
+        <a href="store.html" class="mobile-nav-link"><span class="mobile-pulsar-dot" style="animation-delay: 0.2s;"></span>STORE</a>
+        <a href="blog.html" class="mobile-nav-link nav-active"><span class="mobile-pulsar-dot"></span>BLOG</a>
+        <a href="about.html" class="mobile-nav-link"><span class="mobile-pulsar-dot" style="animation-delay: 0.3s;"></span>ABOUT</a>
+        <a href="contact.html" class="mobile-nav-link"><span class="mobile-pulsar-dot" style="animation-delay: 0.4s;"></span>CONTACT</a>
+        <div class="mobile-community-divider" aria-hidden="true"></div>
+        <span class="mobile-community-label">FOLLOW US</span>
+        <div class="mobile-community-row">
+            <a href="https://www.facebook.com/share/1CiGLjoBiR/" target="_blank" rel="noopener noreferrer" class="mobile-community-link facebook" aria-label="Join Voltica on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+            <a href="https://discord.gg/dqgUxR5JM" target="_blank" rel="noopener noreferrer" class="mobile-community-link discord" aria-label="Join Voltica on Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
+            <a href="https://www.tiktok.com/@volticastore" target="_blank" rel="noopener noreferrer" class="mobile-community-link tiktok" aria-label="Follow Voltica on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg></a>
+        </div>
+    </div>
+
+    <main id="main-content" class="blog-main">
+        <section class="blog-hero" aria-labelledby="blog-hero-title">
+            <div class="blog-hero-inner">
+                <div class="blog-hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span>VOLTICA INSIGHTS</div>
+                <h1 id="blog-hero-title">Deep Dives<br>Into Smart Tech.</h1>
+                <p class="blog-hero-subtitle">Expert analysis. Hardware breakdowns. Bleeding-edge trends. Master the gadgets shaping the future.</p>
+            </div>
+        </section>
+
+        <nav class="blog-categories" aria-label="Blog categories">
+            <a href="#featured" class="blog-category-chip active">All</a>
+            <a href="blog/manifesto.html" class="blog-category-chip">Inside Voltica</a>
+            <a href="blog/q45blog.html" class="blog-category-chip">Audio</a>
+            <a href="blog/ATKghostblog.html" class="blog-category-chip">Gaming Gear</a>
+            <a href="blog/xrealblog.html" class="blog-category-chip">Wearable Tech</a>
+            <a href="#" class="blog-category-chip">Smart Home</a>
+            <a href="#" class="blog-category-chip">Creator Gear</a>
+            <a href="#" class="blog-category-chip">Lifestyle</a>
+        </nav>
+
+        <section id="featured" class="blog-featured" aria-labelledby="featured-article-title">
+            <article class="featured-article-card" aria-labelledby="featured-article-title">
+                <a href="blog/manifesto.html" class="featured-article-media" aria-hidden="true" tabindex="-1">
+                    <img src="assets/images/blog1.jpg" alt="Voltica Store urban campaign — listener wearing premium wireless headphones against a brick wall" loading="lazy" decoding="async">
+                </a>
+                <div class="featured-article-content">
+                    <div class="article-meta">
+                        <span class="article-category">INSIDE VOLTICA</span>
+                        <span class="article-dot" aria-hidden="true"></span>
+                        <time datetime="2026-09-09">Sept 9, 2026</time>
+                        <span class="article-dot" aria-hidden="true"></span>
+                        <span class="article-read-time">5 min read</span>
+                    </div>
+                    <h2 id="featured-article-title" class="featured-article-title">
+                        <a href="blog/manifesto.html">Inside the Voltica Lab: Why We Build Tech for the Obsessed</a>
+                    </h2>
+                    <p class="featured-article-excerpt">Let's skip the corporate fluff right from the start. If you're reading this, you probably care about the exact same things we do: audio that actually moves you, and hardware that doesn't just look good on a spec sheet, but genuinely performs when it matters most.</p>
+                    <div class="featured-article-footer">
+                        <a href="blog/manifesto.html" class="read-article-link">Read the manifesto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="blog-grid-section" aria-labelledby="latest-insights-title">
+            <div class="blog-section-header">
+                <h2 id="latest-insights-title">Latest Insights</h2>
+                <span class="blog-section-count">5 articles</span>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card" aria-labelledby="grid-article-orchestra-title">
+                    <a href="blog/Orchestra2.html" class="blog-card-media" aria-hidden="true" tabindex="-1">
+                        <img src="assets/images/orchestrablog.jpg" alt="Kiwi Ears Orchestra II crystal-clear resin IEMs with honeycomb faceplate and silver-plated copper cable" loading="lazy" decoding="async">
+                    </a>
+                    <div class="blog-card-content">
+                        <div class="article-meta">
+                            <span class="article-category">AUDIO</span>
+                            <span class="article-dot" aria-hidden="true"></span>
+                            <time datetime="2026-11-17">Nov 17, 2026</time>
+                        </div>
+                        <h3 id="grid-article-orchestra-title" class="blog-card-title"><a href="blog/Orchestra2.html">Kiwi Ears Orchestra II Review: Why Real IEMs Beat Everyday Earbuds</a></h3>
+                        <p class="blog-card-excerpt">Discover what makes the Kiwi Ears Orchestra II a massive upgrade over standard wireless earbuds. Ten Balanced Armature drivers, crystal-clear resin shells, and pure studio-grade sound.</p>
+                        <div class="blog-card-footer"><time datetime="2026-11-17">Nov 17</time><span class="article-read-time">6 min</span></div>
+                    </div>
+                </article>
+                <article class="blog-card" aria-labelledby="grid-article-xreal-title">
+                    <a href="blog/xrealblog.html" class="blog-card-media" aria-hidden="true" tabindex="-1">
+                        <img src="assets/images/glass1-1.jpg" alt="XReal 1S AI AR Smart Glasses with Bose sound tuning and auto-dimming electrochromic lenses" loading="lazy" decoding="async">
+                    </a>
+                    <div class="blog-card-content">
+                        <div class="article-meta">
+                            <span class="article-category">WEARABLE TECH</span>
+                            <span class="article-dot" aria-hidden="true"></span>
+                            <time datetime="2026-09-12">Sept 12, 2026</time>
+                        </div>
+                        <h3 id="grid-article-xreal-title" class="blog-card-title"><a href="blog/xrealblog.html">Beyond the Screen: Why the XReal 1S AI AR Smart Glasses Change How We Travel, Work, and Play</a></h3>
+                        <p class="blog-card-excerpt">The XReal 1S AI AR Smart Glasses turn any seat — plane, train, or coffee shop — into a private 500-inch screen. Real-user feedback, key specs, and why Voltica curated them.</p>
+                        <div class="blog-card-footer"><time datetime="2026-09-12">Sept 12</time><span class="article-read-time">7 min</span></div>
+                    </div>
+                </article>
+                <article class="blog-card" aria-labelledby="grid-article-2-title">
+                    <a href="blog/q45blog.html" class="blog-card-media" aria-hidden="true" tabindex="-1">
+                        <img src="assets/images/blog2.jpg" alt="Commuter wearing White Anker Soundcore Space Q45 headphones on a moving train" loading="lazy" decoding="async">
+                    </a>
+                    <div class="blog-card-content">
+                        <div class="article-meta">
+                            <span class="article-category">AUDIO</span>
+                            <span class="article-dot" aria-hidden="true"></span>
+                            <time datetime="2026-09-09">Sept 9, 2026</time>
+                        </div>
+                        <h3 id="grid-article-2-title" class="blog-card-title"><a href="blog/q45blog.html">Anker Soundcore Space Q45: When Your Headphones Become Your Personal Space</a></h3>
+                        <p class="blog-card-excerpt">Adaptive ANC, LDAC, 65-hour battery and multipoint — why the Space Q45 stops being a gadget and starts being a personal space.</p>
+                        <div class="blog-card-footer"><time datetime="2026-09-09">Sept 9</time><span class="article-read-time">7 min</span></div>
+                    </div>
+                </article>
+                <article class="blog-card" aria-labelledby="grid-article-atk-title">
+                    <a href="blog/ATKghostblog.html" class="blog-card-media" aria-hidden="true" tabindex="-1">
+                        <img src="assets/images/ATKghostblog.jpg" alt="ATK Ghost ultralight gaming mouse in forged carbon red with lattice shell on dark stone" loading="lazy" decoding="async">
+                    </a>
+                    <div class="blog-card-content">
+                        <div class="article-meta">
+                            <span class="article-category">GAMING GEAR</span>
+                            <span class="article-dot" aria-hidden="true"></span>
+                            <time datetime="2026-11-28">Nov 28, 2026</time>
+                        </div>
+                        <h3 id="grid-article-atk-title" class="blog-card-title"><a href="blog/ATKghostblog.html">ATK Ghost Gaming Mouse Review: 48g Carbon Shell, Dual 8K Polling, and Why It Matters</a></h3>
+                        <p class="blog-card-excerpt">48g hollow carbon fiber shell, PAW3950 Ultra sensor, Dual 8K polling at 0.163ms. Why the ATK Ghost is a massive upgrade for competitive players.</p>
+                        <div class="blog-card-footer"><time datetime="2026-11-28">Nov 28</time><span class="article-read-time">7 min</span></div>
+                    </div>
+                </article>
+                <div class="blog-grid-empty">
+                    <span class="blog-empty-dot" aria-hidden="true"></span>
+                    <p>More deep dives are being engineered.<br>New articles drop weekly — stay tuned.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-newsletter" aria-labelledby="newsletter-title">
+            <div class="blog-newsletter-card">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <h2 id="newsletter-title">Stay Ahead of the Curve</h2>
+                <p>One email per week. No noise. Just the sharpest analysis in consumer technology.</p>
+                <a href="mailto:contact@volticastore.com?subject=Newsletter%20Subscription" class="blog-newsletter-button">SUBSCRIBE TO INSIGHTS →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="store-footer">
+        <div class="footer-acrylic">
+            <span>© 2026 VOLTICA STORE</span>
+            <span>THE FUTURE OF EVERYDAY</span>
+            <a href="index.html">HOME</a>
+            <a href="store.html">STORE</a>
+            <a href="blog.html" style="color: #fff;">BLOG</a>
+            <a href="about.html">ABOUT</a>
+            <a href="privacy.html">PRIVACY</a>
+            <a href="terms.html">TERMS</a>
+            <a href="shipping.html">SHIPPING</a>
+            <a href="contact.html">CONTACT</a>
+            <div class="footer-social" aria-label="Social media">
+                <a href="https://www.facebook.com/share/1CiGLjoBiR/" target="_blank" rel="noopener noreferrer" class="footer-social-link facebook" aria-label="Voltica on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+                <a href="https://discord.gg/dqgUxR5JM" target="_blank" rel="noopener noreferrer" class="footer-social-link discord" aria-label="Voltica on Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
+                <a href="https://www.tiktok.com/@volticastore" target="_blank" rel="noopener noreferrer" class="footer-social-link tiktok" aria-label="Voltica on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('mobileMenuToggle');
+            const menuOverlay = document.getElementById('mobileMenuOverlay');
+            const header = document.getElementById('storeHeader');
+            function openMenu() { menuToggle.classList.add('is-open'); menuOverlay.classList.add('active'); menuToggle.setAttribute('aria-expanded', 'true'); menuOverlay.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; menuOverlay.scrollTop = 0; }
+            function closeMenu() { menuToggle.classList.remove('is-open'); menuOverlay.classList.remove('active'); menuToggle.setAttribute('aria-expanded', 'false'); menuOverlay.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; }
+            if (menuToggle && menuOverlay) {
+                menuToggle.addEventListener('click', function() { const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true'; isExpanded ? closeMenu() : openMenu(); });
+                menuOverlay.querySelectorAll('a').forEach(link => { link.addEventListener('click', closeMenu); });
+                menuOverlay.addEventListener('click', function(e) { if (e.target === menuOverlay) closeMenu(); });
+                document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && menuOverlay.classList.contains('active')) { closeMenu(); menuToggle.focus(); } });
+                window.addEventListener('resize', function() { if (window.innerWidth > 850 && menuOverlay.classList.contains('active')) closeMenu(); });
+            }
+            if (header) {
+                let ticking = false;
+                window.addEventListener('scroll', function() { if (!ticking) { window.requestAnimationFrame(function() { header.classList.toggle('scrolled', window.pageYOffset > 50); ticking = false; }); ticking = true; } }, { passive: true });
+            }
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (typeof window.gtag === "function") {
+                window.gtag("event", "page_view", { page_title: "Voltica Blog — Deep Dives into Smart Tech", page_location: window.location.href, page_path: "/blog.html" });
+            }
+        });
+    </script>
 </body>
 </html>

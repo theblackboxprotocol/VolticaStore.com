@@ -1,0 +1,77 @@
+/* volticablog.css — recréé le 2026-11-29.
+   Le fichier d'origine était absent du serveur (404) alors que les articles
+   blog/ATKghostblog.html et blog/Orchestra2.html le chargent.
+   Règles reprises mot pour mot du <style> en ligne de l'article Q45
+   (blog/q45blog.html), qui affiche le même bloc CTA correctement.
+   À déposer à la racine du site, à côté de style.css : aucune modification
+   des deux articles n'est nécessaire, ils chargent déjà ../volticablog.css. */
+
+.blog-product-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 32px 0;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    align-items: flex-start;
+}
+
+.blog-product-cta-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.blog-product-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: #fff;
+    color: #050505;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.blog-product-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+}
+
+.blog-product-button.secondary {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.blog-product-button.secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Flèches des boutons (Ghost / Orchestra II) : les SVG n'ont ni width ni
+   height, le navigateur les affiche en 300x150 par défaut — d'où les
+   boutons géants. L'article Q45 n'a pas de flèche, c'est pour ça que la
+   règle manquait. 16px, fixe, pour les deux articles à la fois. */
+.blog-product-button svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.blog-product-cta-note {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+    .blog-product-cta-buttons { flex-direction: column; }
+    .blog-product-button { width: 100%; }
+}
